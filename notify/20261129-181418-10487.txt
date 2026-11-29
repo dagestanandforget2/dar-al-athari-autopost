@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email task is stopped (reason: device_absent, needs your computer). Open Claude → Scheduled tasks to look.
