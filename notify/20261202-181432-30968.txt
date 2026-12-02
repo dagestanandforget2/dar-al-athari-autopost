@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: Telegram autopost missed its 12:20 PM book post today (last post was last night at 7:15 PM). Open the GitHub Actions run for the autopost to look.
