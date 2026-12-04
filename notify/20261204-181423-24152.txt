@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email task (every 2 weeks) is stopped: suspended because your computer was absent (device_absent), so it will not run. Open Claude → Scheduled tasks or Metricool to look.
