@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email task stopped (suspended: device_absent, needs the computer) and is not running. Open Claude → Scheduled tasks or Metricool to look.
