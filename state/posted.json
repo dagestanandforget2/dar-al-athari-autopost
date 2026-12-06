@@ -81,7 +81,8 @@
     "aqeedah-pack",
     "madinah-arabic-course-books-1-3",
     "supportive-pillars-in-cultivating-children-by-shaykh-al-abbaad",
-    "sharh-al-kafiyah-ash-shafiyah-nooniyah-ibn-al-qayyim-al-uthaymeen-شرح-الكافية-الشافية-نونية-ابن-القيم-للشيخ-العثيمين"
+    "sharh-al-kafiyah-ash-shafiyah-nooniyah-ibn-al-qayyim-al-uthaymeen-شرح-الكافية-الشافية-نونية-ابن-القيم-للشيخ-العثيمين",
+    "tafsir-as-sadi-parts-28-29-30"
   ],
   "history": [
     {
@@ -411,6 +412,10 @@
     {
       "handle": "sharh-al-kafiyah-ash-shafiyah-nooniyah-ibn-al-qayyim-al-uthaymeen-شرح-الكافية-الشافية-نونية-ابن-القيم-للشيخ-العثيمين",
       "time": "2026-12-05 17:20 UTC"
+    },
+    {
+      "handle": "tafsir-as-sadi-parts-28-29-30",
+      "time": "2026-12-06 00:15 UTC"
     }
   ],
   "announced_new": [
