@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email task (every 2 weeks) is stopped, suspended because the computer was absent (device_absent); it last ran Nov 1. Open Claude → Scheduled tasks to look.
