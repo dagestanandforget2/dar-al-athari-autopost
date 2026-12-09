@@ -87,7 +87,8 @@
     "raising-children-in-islam-by-shaykh-al-badr",
     "sharh-al-usool-min-ilm-al-usool-shaykh-ibn-uthaymeen-شرح-الأصول-من-علم-الأصول-الشيخ-العثيمين",
     "sharh-kitab-hilyatu-taalibil-ilm-shaykh-uthaymeen-شرح-كتاب-حلية-طالب-العلم-لبكر-أبو-زيد-ـ-الشيخ-العثيمين",
-    "collection-of-treatises-on-riba-usury"
+    "collection-of-treatises-on-riba-usury",
+    "sifatus-us-salat-صفة-الصلاة-الشيخ-العثيمين"
   ],
   "history": [
     {
@@ -441,6 +442,10 @@
     {
       "handle": "collection-of-treatises-on-riba-usury",
       "time": "2026-12-08 17:20 UTC"
+    },
+    {
+      "handle": "sifatus-us-salat-صفة-الصلاة-الشيخ-العثيمين",
+      "time": "2026-12-09 00:15 UTC"
     }
   ],
   "announced_new": [
