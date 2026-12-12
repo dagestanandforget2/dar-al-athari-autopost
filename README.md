@@ -51,6 +51,12 @@ they need your input (e.g. a blog draft waiting for approval) or when something 
 **Tracking:** every store link posted to Telegram carries `utm_source=telegram` and a campaign name
 (`autopost`, `newbooks`, `sale`, `blog`, `code`), so Shopify's reports show the visits and orders the channel sends.
 
+**Instagram Stories (through Metricool):** Instagram's own API needs a Meta developer account, so stories go out
+through Metricool instead. Every morning the "Prepare Instagram stories" workflow runs `ig_story.py`, which draws two
+story images and lists them in `stories/queue.json` (rotation in `state/ig_posted.json`, separate from Telegram).
+A Claude scheduled task ("Dar Al Athari – Daily Instagram Stories") then schedules them in Metricool for
+12:20 PM and 7:15 PM New York time. To make fresh images right now, change `ig-queue/request.txt` or run the workflow by hand.
+
 **Fonts:** the Amiri fonts live in `fonts/` in this repo, so posting never depends on a download.
 
 **If a scheduled post fails:** the workflow DMs you on Telegram straight away.
