@@ -1,0 +1,42 @@
+name: Prepare Instagram stories
+
+# Draws the day's Instagram Story images and lists them in stories/queue.json.
+# It does NOT post to Instagram: a Claude scheduled task reads queue.json and schedules
+# the stories through Metricool (Instagram's own API needs a Meta developer account).
+on:
+  schedule:
+    - cron: "40 9 * * *"   # about 4:40 AM New York; GitHub may start it late, which is fine
+  push:
+    branches: [main]
+    paths: ["ig-queue/request.txt"]   # the Claude task pushes this to ask for images right now
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many stories"
+        type: string
+        default: "2"
+      book:
+        description: "Book name (leave empty for random books)"
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: ig-stories
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Arabic text shaping
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0
+      - run: pip install -q -r requirements.txt
+      - name: Draw stories
+        env:
+          BOOK: ${{ inputs.book }}
+        run: python ig_story.py "${{ inputs.count || '2' }}"
