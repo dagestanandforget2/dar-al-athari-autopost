@@ -33,11 +33,17 @@ for path in files:
         payload = {"automation": str(data["automation"]),
                    "status": str(data["status"]),
                    "details": str(data.get("details", ""))[:300]}
-        if payload["automation"] == "trial_reels":   # the only automation with these fields
+        ads = payload["automation"] in ("meta_ads", "google_ads")
+        if payload["automation"] == "trial_reels" or ads:   # the only automations with these fields
             if str(data.get("summary", "")).strip():
                 payload["summary"] = str(data["summary"]).strip()[:1500]
             if str(data.get("change", "")).strip():
                 payload["change"] = str(data["change"]).strip()[:500]
+        if ads and isinstance(data.get("metrics"), dict):   # weekly ads report figures
+            metrics = {k: v for k, v in data["metrics"].items()
+                       if isinstance(v, (int, float)) and not isinstance(v, bool)}
+            if metrics:
+                payload["metrics"] = metrics
         body = json.dumps(payload).encode()
     except (ValueError, KeyError) as e:
         print("BAD FILE", path, e)       # unreadable: move it aside so it doesn't block others
