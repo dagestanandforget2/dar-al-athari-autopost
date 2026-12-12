@@ -3,7 +3,8 @@
     "three-fundamental-principles-commentaries-compared",
     "islamic-books-for-kids-ages-5-to-7",
     "shaykh-abdur-razzaq-al-badr-books-guide",
-    "ibn-abi-dunya-books-on-the-hereafter"
+    "ibn-abi-dunya-books-on-the-hereafter",
+    "kitab-al-tawhid-english-translation-vs-arabic-commentaries"
   ],
   "history": [
     {
@@ -21,6 +22,10 @@
     {
       "handle": "ibn-abi-dunya-books-on-the-hereafter",
       "time": "2026-12-01 17:49 UTC"
+    },
+    {
+      "handle": "kitab-al-tawhid-english-translation-vs-arabic-commentaries",
+      "time": "2026-12-12 14:40 UTC"
     }
   ]
 }
