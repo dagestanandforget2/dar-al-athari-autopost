@@ -54,7 +54,7 @@ they need your input (e.g. a blog draft waiting for approval) or when something 
 **Instagram Stories (through Metricool):** Instagram's own API needs a Meta developer account, so stories go out
 through Metricool instead. Everything that posts to Telegram (the two daily books, sale roundups, bot posts, flash sales,
 new arrivals, discount codes, blog shares) also draws a story image and drops a small file in `ig-pending/`.
-A Claude scheduled task ("Dar Al Athari – Instagram Stories") runs just after each daily post (12:27 PM and 7:22 PM
+A Claude scheduled task ("Dar Al Athari – Instagram Stories") runs just after each daily post (12:29 PM and 7:29 PM
 New York time), hands the waiting images to Metricool, and deletes the files. So Instagram always shows the same
 book as Telegram, a few minutes later; anything posted from the bot between those times goes out at the next run.
 
