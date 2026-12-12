@@ -214,7 +214,7 @@ def announce(code, headline, summary, book, ends_ts):
                + f"\n(or tap the code above to copy it)")
 
     errors = []
-    skip_ig = os.getenv("SKIP_IG") == "1" or not os.getenv("IG_ACCESS_TOKEN")
+    skip_ig = os.getenv("SKIP_IG") == "1"
     post.STORY_DIR.mkdir(exist_ok=True)
     path = post.STORY_DIR / f"code-{code.lower()}-{int(time.time())}.jpg"
     card.save(path, "JPEG", quality=92)

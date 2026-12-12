@@ -134,7 +134,7 @@ def render_story(books, photos, total):
 def announce(books):
     """One Telegram album + one IG story. Returns errors."""
     import requests
-    skip_ig = os.getenv("SKIP_IG") == "1" or not os.getenv("IG_ACCESS_TOKEN")
+    skip_ig = os.getenv("SKIP_IG") == "1"
     photos = [post.download_image(b["image"]) for b in books[:MAX_PHOTOS]]
     errors = []
 

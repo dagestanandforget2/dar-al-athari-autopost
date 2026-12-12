@@ -191,7 +191,7 @@ def start_sale(text, catalog, reply, announce=True):
 
     # announce
     book.update(price=sale_price, compare_at=old_price, sale_label=f"FLASH SALE  ·  {pct_off}% OFF",
-                sale_ends=label)
+                sale_ends=label, sale_ends_at=ends)
     caption = (f"⚡️ <b>FLASH SALE – {pct_off}% OFF</b> ⚡️\n\n"
                f"📚 <b>{html.escape(book['title'])}</b>\n"
                f"💵 <s>{post.fmt_price(old_price)}</s>  →  <b>{post.fmt_price(sale_price)}</b>\n"

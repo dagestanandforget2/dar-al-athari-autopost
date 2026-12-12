@@ -5,12 +5,13 @@ Each run:
   1. Pulls in-stock books from the store's public catalog (no Shopify token needed)
   2. Picks the next book that hasn't been posted yet
   3. Builds a 1080x1920 story image (photo + title + price + site)
-  4. Publishes it as an Instagram Story
+  4. Queues it as an Instagram Story (published through Metricool, see ig_post_story)
   5. Posts the book photo + name + price + "Buy now" button to the Telegram channel
   6. Records it in state/posted.json so it isn't repeated until every book has had a turn
 
 Env vars (set as GitHub secrets / workflow env):
-  IG_ACCESS_TOKEN     Instagram long-lived token (Instagram Login)
+  IG_ACCESS_TOKEN     optional. Without it (the normal case) stories are queued in ig-pending/
+                      and a Claude scheduled task publishes them through Metricool.
   TELEGRAM_BOT_TOKEN  from @BotFather
   TELEGRAM_CHANNEL    e.g. @daralathari  (or the numeric -100... id)
   GITHUB_REPOSITORY   set automatically by GitHub Actions (owner/repo)
@@ -38,6 +39,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 ROOT = Path(__file__).resolve().parent
 STATE_FILE = ROOT / "state" / "posted.json"
 STORY_DIR = ROOT / "stories"
+IG_PENDING = ROOT / "ig-pending"
 FONT_DIR = ROOT / "fonts"
 
 SHOP_URL = os.getenv("SHOP_URL", "https://daralathari.com").rstrip("/")
@@ -344,7 +346,7 @@ def push_files(paths, message):
     raise RuntimeError("git push failed")
 
 
-def prune_old_stories(keep=6):
+def prune_old_stories(keep=20):
     files = sorted(STORY_DIR.glob("*.jpg"), key=lambda p: p.stat().st_mtime)
     old = files[:-keep]
     for f in old:
@@ -353,7 +355,30 @@ def prune_old_stories(keep=6):
 
 
 # ---------------------------------------------------------------- Instagram
-def ig_post_story(image_url):
+def ig_post_story(image_url, expires_at=None):
+    """Send one story image to Instagram.
+
+    Instagram's own API needs a Meta developer account, which the store doesn't have, so the
+    normal path is a queue: a small file is pushed to ig-pending/, and the Claude scheduled task
+    "Dar Al Athari – Instagram Stories" hands it to Metricool, which publishes the Story.
+    If IG_ACCESS_TOKEN is ever set, the story is posted straight through Instagram's API instead.
+    expires_at (unix time) marks stories that must not go out late, e.g. a flash sale."""
+    if os.getenv("IG_ACCESS_TOKEN"):
+        return ig_post_direct(image_url)
+    name = image_url.rsplit("/", 1)[-1]
+    IG_PENDING.mkdir(exist_ok=True)
+    entry = IG_PENDING / f"{time.strftime('%Y%m%d-%H%M%S', time.gmtime())}-{name.rsplit('.', 1)[0][:60]}.json"
+    entry.write_text(json.dumps({
+        "image": image_url,
+        "queued_at": int(time.time()),
+        "queued_at_utc": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
+        "expires_at": int(expires_at) if expires_at else None,
+    }, indent=2) + "\n")
+    push_files([entry], f"ig story queued: {name[:60]}")
+    return f"queued for Metricool ({entry.name})"
+
+
+def ig_post_direct(image_url):
     token = os.environ["IG_ACCESS_TOKEN"]
     me = requests.get(f"{IG_API}/me", params={"fields": "user_id,username", "access_token": token}, timeout=30)
     me.raise_for_status()
@@ -457,11 +482,11 @@ def record_posted(handle):
 def publish(book, dry=False, skip_ig=None, skip_tg=None, caption=None, record=True):
     """Render the story and post one book everywhere that's configured. Returns a list of errors."""
     if skip_ig is None:
-        skip_ig = os.getenv("SKIP_IG") == "1" or not os.getenv("IG_ACCESS_TOKEN")
+        skip_ig = os.getenv("SKIP_IG") == "1"
     if skip_tg is None:
         skip_tg = os.getenv("SKIP_TELEGRAM") == "1" or not os.getenv("TELEGRAM_BOT_TOKEN")
     if skip_ig:
-        print("Instagram skipped (no IG_ACCESS_TOKEN yet or turned off for this run)")
+        print("Instagram skipped (turned off for this run)")
     if skip_tg:
         print("Telegram skipped (no TELEGRAM_BOT_TOKEN yet or turned off for this run)")
     print(f"Posting: {book['title']} – {fmt_price(book['price'])}")
@@ -492,7 +517,7 @@ def publish(book, dry=False, skip_ig=None, skip_tg=None, caption=None, record=Tr
             push_files([STORY_DIR, *removed], f"story: {book['handle']}")
             image_url = f"https://raw.githubusercontent.com/{repo}/{branch}/stories/{story_path.name}"
             time.sleep(10)
-            print("Instagram story id:", ig_post_story(image_url))
+            print("Instagram story:", ig_post_story(image_url, book.get("sale_ends_at")))
         except Exception as e:
             errors.append(f"Instagram: {e}")
 

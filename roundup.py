@@ -228,7 +228,7 @@ def telegram_album(books, photos, caption):
 # ---------------------------------------------------------------- publish
 def publish_roundup(pool, first=None, intro=None, dry=False):
     """Post a roundup of up to 3 sale books. Returns (featured books, errors)."""
-    skip_ig = os.getenv("SKIP_IG") == "1" or not os.getenv("IG_ACCESS_TOKEN")
+    skip_ig = os.getenv("SKIP_IG") == "1"
     skip_tg = os.getenv("SKIP_TELEGRAM") == "1" or not os.getenv("TELEGRAM_BOT_TOKEN")
     state = post.load_state()
     books = pick(pool, state, 3, first)

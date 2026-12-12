@@ -1,7 +1,7 @@
 # Dar Al Athari Autopost
 
 Posts one in-stock book from daralathari.com twice a day:
-- **Instagram Story**: branded image with title, price and site
+- **Instagram Story**: branded image with title, price and site (published through Metricool)
 - **Telegram channel**: book photo, title, price and a "Buy now" button
 
 Books rotate randomly and none repeats until every book has been posted.
@@ -41,7 +41,7 @@ are read from the live page. Three ways to start it:
 - the blog-writing scheduled task adds a file to `blog-queue/` after you approve a post (automatic);
 - Actions → Share a blog article → Run workflow → paste the article link or handle;
 - DM the bot `/blog <link or handle>` (add ` again` at the end to re-share).
-Each article is shared once (`state/blog_posted.json`). Instagram is skipped until `IG_ACCESS_TOKEN` is set.
+Each article is shared once (`state/blog_posted.json`).
 
 **Alerts from the scheduled tasks (Telegram DMs):** the Claude scheduled tasks message you through the bot when
 they need your input (e.g. a blog draft waiting for approval) or when something didn't run normally. A task runs
@@ -52,10 +52,11 @@ they need your input (e.g. a blog draft waiting for approval) or when something 
 (`autopost`, `newbooks`, `sale`, `blog`, `code`), so Shopify's reports show the visits and orders the channel sends.
 
 **Instagram Stories (through Metricool):** Instagram's own API needs a Meta developer account, so stories go out
-through Metricool instead. Every morning the "Prepare Instagram stories" workflow runs `ig_story.py`, which draws two
-story images and lists them in `stories/queue.json` (rotation in `state/ig_posted.json`, separate from Telegram).
-A Claude scheduled task ("Dar Al Athari – Daily Instagram Stories") then schedules them in Metricool for
-12:20 PM and 7:15 PM New York time. To make fresh images right now, change `ig-queue/request.txt` or run the workflow by hand.
+through Metricool instead. Everything that posts to Telegram (the two daily books, sale roundups, bot posts, flash sales,
+new arrivals, discount codes, blog shares) also draws a story image and drops a small file in `ig-pending/`.
+A Claude scheduled task ("Dar Al Athari – Instagram Stories") runs just after each daily post (12:27 PM and 7:22 PM
+New York time), hands the waiting images to Metricool, and deletes the files. So Instagram always shows the same
+book as Telegram, a few minutes later; anything posted from the bot between those times goes out at the next run.
 
 **Fonts:** the Amiri fonts live in `fonts/` in this repo, so posting never depends on a download.
 

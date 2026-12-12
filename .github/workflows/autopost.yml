@@ -15,7 +15,7 @@ on:
         description: "What to do"
         type: choice
         options: [telegram only, post to both, instagram only, test image only]
-        default: telegram only
+        default: post to both
 
 permissions:
   contents: write
