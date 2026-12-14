@@ -98,7 +98,8 @@
     "the-four-rules-al-qawaid-al-arba",
     "the-removal-of-the-doubts-kashf-ash-shubuhat-sharh-shaykh-fawzan",
     "duroos-fi-sharh-nawaaqid-al-islaam-shaykh-al-fawzaanدروس-في-شرح-نواقض-الإسلام-ـ-الشيخ-الفوزان",
-    "the-crime-of-tamayyu-upon-the-salafi-manhaj"
+    "the-crime-of-tamayyu-upon-the-salafi-manhaj",
+    "kitab-at-tawhid-matn"
   ],
   "history": [
     {
@@ -496,6 +497,10 @@
     {
       "handle": "the-crime-of-tamayyu-upon-the-salafi-manhaj",
       "time": "2026-12-14 00:15 UTC"
+    },
+    {
+      "handle": "kitab-at-tawhid-matn",
+      "time": "2026-12-14 17:20 UTC"
     }
   ],
   "announced_new": [
