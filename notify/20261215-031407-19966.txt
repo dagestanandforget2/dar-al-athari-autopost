@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email (every 2 weeks) stopped on its own: paused because the computer was not available (device_absent), so it will not run. Open Claude → Scheduled tasks or Metricool to look.
