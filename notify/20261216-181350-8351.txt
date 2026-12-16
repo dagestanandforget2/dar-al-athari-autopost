@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email (every 2 weeks) task has stopped (suspended: computer not connected, device_absent), so it will not run. Open Claude → Scheduled tasks to look.
