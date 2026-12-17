@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email (every 2 weeks) task is stopped by the system (reason: device_absent, it needs the owner's computer), so the Dec 15 run did not happen. Open Claude → Scheduled tasks or Metricool to look.
