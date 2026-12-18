@@ -106,7 +106,8 @@
     "when-the-moon-split",
     "ar-rad-ala-zanadiqa-wal-jahmiya-imam-ahmad-الرد-على-الزنادقة-و-الجهمية-25-off-damaged",
     "naqd-ad-darimi-ala-al-marisi",
-    "sharh-usool-fi-tafseer-shaykh-uthaymeen-شرح-أصول-في-التفسير-الشيخ-العثيمين"
+    "sharh-usool-fi-tafseer-shaykh-uthaymeen-شرح-أصول-في-التفسير-الشيخ-العثيمين",
+    "at-taliq-ala-sahih-al-bukhari-ibn-uthaymeen"
   ],
   "history": [
     {
@@ -536,6 +537,10 @@
     {
       "handle": "sharh-usool-fi-tafseer-shaykh-uthaymeen-شرح-أصول-في-التفسير-الشيخ-العثيمين",
       "time": "2026-12-18 00:15 UTC"
+    },
+    {
+      "handle": "at-taliq-ala-sahih-al-bukhari-ibn-uthaymeen",
+      "time": "2026-12-18 04:38 UTC"
     }
   ],
   "announced_new": [
