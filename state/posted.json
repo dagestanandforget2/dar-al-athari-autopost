@@ -108,7 +108,8 @@
     "naqd-ad-darimi-ala-al-marisi",
     "sharh-usool-fi-tafseer-shaykh-uthaymeen-شرح-أصول-في-التفسير-الشيخ-العثيمين",
     "at-taliq-ala-sahih-al-bukhari-ibn-uthaymeen",
-    "riyadh-us-saliheen-2-volume"
+    "riyadh-us-saliheen-2-volume",
+    "sharh-arbaeen-an-nawawi-by-shaykh-al-uthaymeen-شرح-الأربعين-النووية-ـ-الشيخ-العثيمين"
   ],
   "history": [
     {
@@ -546,6 +547,10 @@
     {
       "handle": "riyadh-us-saliheen-2-volume",
       "time": "2026-12-18 17:21 UTC"
+    },
+    {
+      "handle": "sharh-arbaeen-an-nawawi-by-shaykh-al-uthaymeen-شرح-الأربعين-النووية-ـ-الشيخ-العثيمين",
+      "time": "2026-12-19 00:15 UTC"
     }
   ],
   "announced_new": [
