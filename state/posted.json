@@ -111,7 +111,8 @@
     "riyadh-us-saliheen-2-volume",
     "sharh-arbaeen-an-nawawi-by-shaykh-al-uthaymeen-شرح-الأربعين-النووية-ـ-الشيخ-العثيمين",
     "zad-al-mustaqni-al-hajjawi-dar-ibn-al-jawzi",
-    "the-four-fundamental-principles-explained-by-shaykh-fawzan"
+    "the-four-fundamental-principles-explained-by-shaykh-fawzan",
+    "the-explanation-of-the-three-fundamental-principles-shaykh-fawzan"
   ],
   "history": [
     {
@@ -561,6 +562,10 @@
     {
       "handle": "the-four-fundamental-principles-explained-by-shaykh-fawzan",
       "time": "2026-12-20 00:15 UTC"
+    },
+    {
+      "handle": "the-explanation-of-the-three-fundamental-principles-shaykh-fawzan",
+      "time": "2026-12-20 17:20 UTC"
     }
   ],
   "announced_new": [
