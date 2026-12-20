@@ -5,6 +5,12 @@ on:
   # (GitHub's own schedule ran hours late, so it isn't used for posting.)
   repository_dispatch:
     types: [scheduled-post]
+  # The third book of the day, for the Instagram Story only (nothing goes to Telegram).
+  # The Claude scheduled task "Dar Al Athari – Instagram Stories" starts it at about 4:29 PM
+  # New York time by running ./ig-extra.sh, which updates this file.
+  push:
+    branches: [main]
+    paths: ["ig-request/request.txt"]
   workflow_dispatch:
     inputs:
       book:
@@ -47,7 +53,9 @@ jobs:
           BOOK: ${{ inputs.book }}
           DRY_RUN: ${{ inputs.mode == 'test image only' && '1' || '0' }}
           SKIP_IG: ${{ inputs.mode == 'telegram only' && '1' || '0' }}
-          SKIP_TELEGRAM: ${{ inputs.mode == 'instagram only' && '1' || '0' }}
+          SKIP_TELEGRAM: ${{ (inputs.mode == 'instagram only' || github.event_name == 'push') && '1' || '0' }}
+          # The extra Instagram book is always a single book, never the daily sale roundup.
+          ROUNDUP: ${{ github.event_name == 'push' && '0' || '1' }}
         run: |
           git config user.name  "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
@@ -64,7 +72,7 @@ jobs:
       # Tells the Shelf Locator dashboard whether this run posted. Does nothing until the
       # AUTOMATION_SECRET secret is added, and can never fail the run.
       - name: Report run to Shelf Locator
-        if: always() && inputs.mode != 'test image only'
+        if: always() && inputs.mode != 'test image only' && github.event_name != 'push'
         continue-on-error: true
         env:
           AUTOMATION_SECRET: ${{ secrets.AUTOMATION_SECRET }}
@@ -106,3 +114,14 @@ jobs:
           curl -fsS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_OWNER_ID}" \
             --data-urlencode "text=⚠️ Autopost: the scheduled book post did not go out. DM me /random to post one now, or open GitHub → Actions → Post a book to see what went wrong." > /dev/null
+
+      - name: Tell the owner if the extra Instagram story failed
+        if: failure() && github.event_name == 'push'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_ID: ${{ secrets.TELEGRAM_OWNER_ID }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_OWNER_ID" ] || exit 0
+          curl -fsS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_OWNER_ID}" \
+            --data-urlencode "text=⚠️ Autopost: the extra Instagram story (third book of the day) was not drawn. Open GitHub → Actions → Post a book to see what went wrong." > /dev/null

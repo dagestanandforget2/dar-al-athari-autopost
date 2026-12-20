@@ -1,8 +1,9 @@
 # Dar Al Athari Autopost
 
-Posts one in-stock book from daralathari.com twice a day:
-- **Instagram Story**: branded image with title, price and site (published through Metricool)
-- **Telegram channel**: book photo, title, price and a "Buy now" button
+Posts in-stock books from daralathari.com every day:
+- **Telegram channel**: two books a day (12:20 PM and 7:15 PM New York time), each with photo, title, price and a "Buy now" button
+- **Instagram Story**: three books a day, as a branded image with title, price and site (published through Metricool):
+  the same two books as Telegram, plus one more at about 4:30 PM that goes to Instagram only
 
 Books rotate randomly and none repeats until every book has been posted.
 Sold-out books are skipped automatically. New books are picked up automatically.
@@ -55,8 +56,14 @@ they need your input (e.g. a blog draft waiting for approval) or when something 
 through Metricool instead. Everything that posts to Telegram (the two daily books, sale roundups, bot posts, flash sales,
 new arrivals, discount codes, blog shares) also draws a story image and drops a small file in `ig-pending/`.
 A Claude scheduled task ("Dar Al Athari – Instagram Stories") runs just after each daily post (12:29 PM and 7:29 PM
-New York time), hands the waiting images to Metricool, and deletes the files. So Instagram always shows the same
+New York time, plus 4:29 PM for the third book, below), hands the waiting images to Metricool, and deletes the files. So Instagram always shows the same
 book as Telegram, a few minutes later; anything posted from the bot between those times goes out at the next run.
+
+**Third Instagram book of the day:** the same scheduled task also runs at 4:29 PM. On that run it first runs
+`./ig-extra.sh`, which writes today's date into `ig-request/request.txt`. That push starts "Post a book" in
+Instagram-only mode: it picks the next book in the same rotation (so nothing repeats), draws the story and queues it
+in `ig-pending/`, and the task hands it to Metricool a couple of minutes later. Nothing is sent to Telegram.
+To go back to two a day, remove the 4:29 PM run from the scheduled task.
 
 **Fonts:** the Amiri fonts live in `fonts/` in this repo, so posting never depends on a download.
 
