@@ -112,7 +112,8 @@
     "sharh-arbaeen-an-nawawi-by-shaykh-al-uthaymeen-شرح-الأربعين-النووية-ـ-الشيخ-العثيمين",
     "zad-al-mustaqni-al-hajjawi-dar-ibn-al-jawzi",
     "the-four-fundamental-principles-explained-by-shaykh-fawzan",
-    "the-explanation-of-the-three-fundamental-principles-shaykh-fawzan"
+    "the-explanation-of-the-three-fundamental-principles-shaykh-fawzan",
+    "sharh-al-aqeedah-al-wasitiyyah-al-luhaydan"
   ],
   "history": [
     {
@@ -566,6 +567,10 @@
     {
       "handle": "the-explanation-of-the-three-fundamental-principles-shaykh-fawzan",
       "time": "2026-12-20 17:20 UTC"
+    },
+    {
+      "handle": "sharh-al-aqeedah-al-wasitiyyah-al-luhaydan",
+      "time": "2026-12-20 19:01 UTC"
     }
   ],
   "announced_new": [
