@@ -4,7 +4,8 @@
     "islamic-books-for-kids-ages-5-to-7",
     "shaykh-abdur-razzaq-al-badr-books-guide",
     "ibn-abi-dunya-books-on-the-hereafter",
-    "kitab-al-tawhid-english-translation-vs-arabic-commentaries"
+    "kitab-al-tawhid-english-translation-vs-arabic-commentaries",
+    "multi-volume-islamic-book-sets-guide"
   ],
   "history": [
     {
@@ -26,6 +27,10 @@
     {
       "handle": "kitab-al-tawhid-english-translation-vs-arabic-commentaries",
       "time": "2026-12-12 14:40 UTC"
+    },
+    {
+      "handle": "multi-volume-islamic-book-sets-guide",
+      "time": "2026-12-21 17:48 UTC"
     }
   ]
 }
