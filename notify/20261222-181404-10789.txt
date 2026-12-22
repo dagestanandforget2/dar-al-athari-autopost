@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email (every 2 weeks) stopped: on hold since it needs the owner's computer (device_absent), so the Dec 1 and Dec 15 runs did not fire. Open Claude → Scheduled tasks or Metricool to look.
