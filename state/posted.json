@@ -117,7 +117,8 @@
     "the-book-of-marriage-from-the-explanation-of-bulugh-al-maram-3-parts-by-shaykh-al-uthaymeen",
     "sharh-qawaid-al-muthla-shaykh-ibn-uthaymeen-شرح-القواعد-المثلى-في-صفات-الله-وأسمائه-الحسنى",
     "sharh-usool-al-iman-shaykh-fawzan-شرح-أصول-الإيمان-الشيخ-صالح",
-    "history-of-islam-abu-bakr-as-siddiq"
+    "history-of-islam-abu-bakr-as-siddiq",
+    "sharh-usool-us-sunnah-imam-ahmad-imam-al-albani-أصول-السنة-للإمام-أحمد-بن-حنبل-بخط-الشيخ-الألباني"
   ],
   "history": [
     {
@@ -591,6 +592,10 @@
     {
       "handle": "history-of-islam-abu-bakr-as-siddiq",
       "time": "2026-12-22 00:16 UTC"
+    },
+    {
+      "handle": "sharh-usool-us-sunnah-imam-ahmad-imam-al-albani-أصول-السنة-للإمام-أحمد-بن-حنبل-بخط-الشيخ-الألباني",
+      "time": "2026-12-22 17:20 UTC"
     }
   ],
   "announced_new": [
