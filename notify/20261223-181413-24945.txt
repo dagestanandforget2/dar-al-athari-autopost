@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email (every 2 weeks) is on hold and stopped on its own (reason: device_absent, its computer was not available), so it will not run until fixed. Open Claude → Scheduled tasks or Metricool to look.
