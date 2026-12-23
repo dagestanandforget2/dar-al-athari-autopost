@@ -119,7 +119,8 @@
     "sharh-usool-al-iman-shaykh-fawzan-شرح-أصول-الإيمان-الشيخ-صالح",
     "history-of-islam-abu-bakr-as-siddiq",
     "sharh-usool-us-sunnah-imam-ahmad-imam-al-albani-أصول-السنة-للإمام-أحمد-بن-حنبل-بخط-الشيخ-الألباني",
-    "the-disappearance-of-knowledge"
+    "the-disappearance-of-knowledge",
+    "tas-hil-al-ilmam-bulugh-al-maram-al-fawzan"
   ],
   "history": [
     {
@@ -601,6 +602,10 @@
     {
       "handle": "the-disappearance-of-knowledge",
       "time": "2026-12-22 21:30 UTC"
+    },
+    {
+      "handle": "tas-hil-al-ilmam-bulugh-al-maram-al-fawzan",
+      "time": "2026-12-23 00:15 UTC"
     }
   ],
   "announced_new": [
