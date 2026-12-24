@@ -122,7 +122,8 @@
     "the-disappearance-of-knowledge",
     "tas-hil-al-ilmam-bulugh-al-maram-al-fawzan",
     "islam-honors-the-woman-by-shaykh-abdur-razzaq-al-badr",
-    "explanation-of-the-book-of-divorce-3-parts-by-shaykh-al-uthaymeen"
+    "explanation-of-the-book-of-divorce-3-parts-by-shaykh-al-uthaymeen",
+    "sharh-nadhm-qawaid-al-irab-shaykh-al-uthaymeen-شرح-نظم-قواعد-الإعراب-الشيخ-محمد-بن-صالح-العثيمين"
   ],
   "history": [
     {
@@ -616,6 +617,10 @@
     {
       "handle": "explanation-of-the-book-of-divorce-3-parts-by-shaykh-al-uthaymeen",
       "time": "2026-12-23 21:30 UTC"
+    },
+    {
+      "handle": "sharh-nadhm-qawaid-al-irab-shaykh-al-uthaymeen-شرح-نظم-قواعد-الإعراب-الشيخ-محمد-بن-صالح-العثيمين",
+      "time": "2026-12-24 00:15 UTC"
     }
   ],
   "announced_new": [
