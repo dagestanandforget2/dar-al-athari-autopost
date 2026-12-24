@@ -124,7 +124,8 @@
     "islam-honors-the-woman-by-shaykh-abdur-razzaq-al-badr",
     "explanation-of-the-book-of-divorce-3-parts-by-shaykh-al-uthaymeen",
     "sharh-nadhm-qawaid-al-irab-shaykh-al-uthaymeen-شرح-نظم-قواعد-الإعراب-الشيخ-محمد-بن-صالح-العثيمين",
-    "diseases-of-the-hearts-and-their-cures"
+    "diseases-of-the-hearts-and-their-cures",
+    "stories-of-the-prophets"
   ],
   "history": [
     {
@@ -626,6 +627,10 @@
     {
       "handle": "diseases-of-the-hearts-and-their-cures",
       "time": "2026-12-24 17:20 UTC"
+    },
+    {
+      "handle": "stories-of-the-prophets",
+      "time": "2026-12-24 21:30 UTC"
     }
   ],
   "announced_new": [
