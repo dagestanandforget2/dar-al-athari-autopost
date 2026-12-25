@@ -125,7 +125,8 @@
     "explanation-of-the-book-of-divorce-3-parts-by-shaykh-al-uthaymeen",
     "sharh-nadhm-qawaid-al-irab-shaykh-al-uthaymeen-شرح-نظم-قواعد-الإعراب-الشيخ-محمد-بن-صالح-العثيمين",
     "diseases-of-the-hearts-and-their-cures",
-    "stories-of-the-prophets"
+    "stories-of-the-prophets",
+    "a-commentary-on-the-letter-of-imam-muḥammad-bin-ʿabd-al-wahhab-to-the-people-of-al-qasim"
   ],
   "history": [
     {
@@ -631,6 +632,10 @@
     {
       "handle": "stories-of-the-prophets",
       "time": "2026-12-24 21:30 UTC"
+    },
+    {
+      "handle": "a-commentary-on-the-letter-of-imam-muḥammad-bin-ʿabd-al-wahhab-to-the-people-of-al-qasim",
+      "time": "2026-12-25 00:16 UTC"
     }
   ],
   "announced_new": [
