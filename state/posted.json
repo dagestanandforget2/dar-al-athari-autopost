@@ -127,7 +127,8 @@
     "diseases-of-the-hearts-and-their-cures",
     "stories-of-the-prophets",
     "a-commentary-on-the-letter-of-imam-muḥammad-bin-ʿabd-al-wahhab-to-the-people-of-al-qasim",
-    "rawdat-al-muhibbin-ibn-al-qayyim"
+    "rawdat-al-muhibbin-ibn-al-qayyim",
+    "sittings-during-the-blessed-month-of-ramadan"
   ],
   "history": [
     {
@@ -641,6 +642,10 @@
     {
       "handle": "rawdat-al-muhibbin-ibn-al-qayyim",
       "time": "2026-12-25 17:20 UTC"
+    },
+    {
+      "handle": "sittings-during-the-blessed-month-of-ramadan",
+      "time": "2026-12-25 21:30 UTC"
     }
   ],
   "announced_new": [
