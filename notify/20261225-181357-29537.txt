@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email task is on hold (stopped: computer not connected, device_absent), so it may not run on Jan 1. Open Claude → Scheduled tasks or Metricool to look.
