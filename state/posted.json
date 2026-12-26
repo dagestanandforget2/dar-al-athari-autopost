@@ -128,7 +128,8 @@
     "stories-of-the-prophets",
     "a-commentary-on-the-letter-of-imam-muḥammad-bin-ʿabd-al-wahhab-to-the-people-of-al-qasim",
     "rawdat-al-muhibbin-ibn-al-qayyim",
-    "sittings-during-the-blessed-month-of-ramadan"
+    "sittings-during-the-blessed-month-of-ramadan",
+    "sharh-sahih-al-bukhari-ibn-baz"
   ],
   "history": [
     {
@@ -646,6 +647,10 @@
     {
       "handle": "sittings-during-the-blessed-month-of-ramadan",
       "time": "2026-12-25 21:30 UTC"
+    },
+    {
+      "handle": "sharh-sahih-al-bukhari-ibn-baz",
+      "time": "2026-12-26 00:15 UTC"
     }
   ],
   "announced_new": [
