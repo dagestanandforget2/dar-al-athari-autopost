@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email (every 2 weeks) is on hold (suspension reason: device_absent) and won't run until turned back on. Open Claude → Scheduled tasks or Metricool to look.
