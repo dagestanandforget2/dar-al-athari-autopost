@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: 'New Arrivals email (every 2 weeks)' task is on hold (reason: device_absent, computer not reachable) so it will not run until that clears. Open Claude → Scheduled tasks or Metricool to look.
