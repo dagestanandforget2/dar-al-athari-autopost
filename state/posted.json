@@ -135,7 +135,8 @@
     "collection-of-treatises-fatawa-on-fiqh-of-polygyny-marital-conduct-fair-treatment-in-polygyny",
     "the-salafs-approach-to-worship",
     "sharh-kashf-ash-shubuhat-usul-us-sittah-shaykh-ibn-uthaymeen-شرح-كشف-الشبهات-وشرح-الأصول-الستة",
-    "the-nullifiers-of-islam-nawaqid-al-islam"
+    "the-nullifiers-of-islam-nawaqid-al-islam",
+    "bulugh-al-maram"
   ],
   "history": [
     {
@@ -681,6 +682,10 @@
     {
       "handle": "the-nullifiers-of-islam-nawaqid-al-islam",
       "time": "2026-12-28 00:15 UTC"
+    },
+    {
+      "handle": "bulugh-al-maram",
+      "time": "2026-12-28 17:20 UTC"
     }
   ],
   "announced_new": [
