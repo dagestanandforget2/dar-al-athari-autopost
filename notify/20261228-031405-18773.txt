@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: 'New Arrivals email (every 2 weeks)' task is on hold (device_absent: needs your computer for Chrome), so it has not run since Nov 1. Open Claude → Scheduled tasks to look.
