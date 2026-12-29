@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email (every 2 weeks): missed its Dec 15, 1:23 PM run (last run on record: Nov 1). It is still enabled, next run Jan 1; it needs your computer on. Open Claude → Scheduled tasks or Metricool to look.
