@@ -145,7 +145,8 @@
     "sharh-al-aqeedah-al-wasitiyah-sheikh-ibn-uthaymeen-شرح-العقيدة-الواسطية-للشيخ-ابن-عثيمين",
     "sahih-al-bukhari-english-arabic-9-volumes",
     "explanation-of-40-nawawi-by-shaykh-fawzaan-harakat-المنحة-الربانية-في-شرح-الأربعين-النووية-الشيخ-الفوزان",
-    "miftah-dar-as-saadah-ibn-al-qayyim"
+    "miftah-dar-as-saadah-ibn-al-qayyim",
+    "as-say-al-hathith-ubayd-al-jabiri"
   ],
   "history": [
     {
@@ -731,6 +732,10 @@
     {
       "handle": "miftah-dar-as-saadah-ibn-al-qayyim",
       "time": "2026-12-31 17:20 UTC"
+    },
+    {
+      "handle": "as-say-al-hathith-ubayd-al-jabiri",
+      "time": "2026-12-31 21:30 UTC"
     }
   ],
   "announced_new": [
