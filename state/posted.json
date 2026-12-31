@@ -144,7 +144,8 @@
     "tawakkul-on-allah-by-shaykh-al-badr",
     "sharh-al-aqeedah-al-wasitiyah-sheikh-ibn-uthaymeen-شرح-العقيدة-الواسطية-للشيخ-ابن-عثيمين",
     "sahih-al-bukhari-english-arabic-9-volumes",
-    "explanation-of-40-nawawi-by-shaykh-fawzaan-harakat-المنحة-الربانية-في-شرح-الأربعين-النووية-الشيخ-الفوزان"
+    "explanation-of-40-nawawi-by-shaykh-fawzaan-harakat-المنحة-الربانية-في-شرح-الأربعين-النووية-الشيخ-الفوزان",
+    "miftah-dar-as-saadah-ibn-al-qayyim"
   ],
   "history": [
     {
@@ -726,6 +727,10 @@
     {
       "handle": "explanation-of-40-nawawi-by-shaykh-fawzaan-harakat-المنحة-الربانية-في-شرح-الأربعين-النووية-الشيخ-الفوزان",
       "time": "2026-12-31 00:15 UTC"
+    },
+    {
+      "handle": "miftah-dar-as-saadah-ibn-al-qayyim",
+      "time": "2026-12-31 17:20 UTC"
     }
   ],
   "announced_new": [
