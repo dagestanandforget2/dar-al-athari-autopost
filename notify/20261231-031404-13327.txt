@@ -1,0 +1,1 @@
+🚨 Dar Al Athari check: New Arrivals email missed its Dec 15 1:23 PM run (last fired Nov 1). Open Claude → Scheduled tasks or Metricool to look.
