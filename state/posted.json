@@ -143,7 +143,8 @@
     "the-explanation-of-the-nullifiers-of-islam-by-shaykh-ibn-baz",
     "tawakkul-on-allah-by-shaykh-al-badr",
     "sharh-al-aqeedah-al-wasitiyah-sheikh-ibn-uthaymeen-شرح-العقيدة-الواسطية-للشيخ-ابن-عثيمين",
-    "sahih-al-bukhari-english-arabic-9-volumes"
+    "sahih-al-bukhari-english-arabic-9-volumes",
+    "explanation-of-40-nawawi-by-shaykh-fawzaan-harakat-المنحة-الربانية-في-شرح-الأربعين-النووية-الشيخ-الفوزان"
   ],
   "history": [
     {
@@ -721,6 +722,10 @@
     {
       "handle": "sahih-al-bukhari-english-arabic-9-volumes",
       "time": "2026-12-30 21:30 UTC"
+    },
+    {
+      "handle": "explanation-of-40-nawawi-by-shaykh-fawzaan-harakat-المنحة-الربانية-في-شرح-الأربعين-النووية-الشيخ-الفوزان",
+      "time": "2026-12-31 00:15 UTC"
     }
   ],
   "announced_new": [
