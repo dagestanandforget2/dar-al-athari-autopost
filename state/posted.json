@@ -146,7 +146,8 @@
     "sahih-al-bukhari-english-arabic-9-volumes",
     "explanation-of-40-nawawi-by-shaykh-fawzaan-harakat-المنحة-الربانية-في-شرح-الأربعين-النووية-الشيخ-الفوزان",
     "miftah-dar-as-saadah-ibn-al-qayyim",
-    "as-say-al-hathith-ubayd-al-jabiri"
+    "as-say-al-hathith-ubayd-al-jabiri",
+    "abridged-biography-of-prophet-muhammad-peace-be-upon-him"
   ],
   "history": [
     {
@@ -736,6 +737,10 @@
     {
       "handle": "as-say-al-hathith-ubayd-al-jabiri",
       "time": "2026-12-31 21:30 UTC"
+    },
+    {
+      "handle": "abridged-biography-of-prophet-muhammad-peace-be-upon-him",
+      "time": "2027-01-01 00:16 UTC"
     }
   ],
   "announced_new": [
