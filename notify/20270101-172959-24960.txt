@@ -1,0 +1,1 @@
+Instagram Stories need attention: one waiting blog story was not posted because its image is missing from the stories folder, so it stays in the queue; the other story was scheduled normally.
