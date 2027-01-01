@@ -148,7 +148,8 @@
     "miftah-dar-as-saadah-ibn-al-qayyim",
     "as-say-al-hathith-ubayd-al-jabiri",
     "abridged-biography-of-prophet-muhammad-peace-be-upon-him",
-    "characteristics-of-the-hypocrites-imam-ibn-al-qayyim"
+    "characteristics-of-the-hypocrites-imam-ibn-al-qayyim",
+    "a-treatise-on-hijab-shaykh-ibn-uthaymeen"
   ],
   "history": [
     {
@@ -746,6 +747,10 @@
     {
       "handle": "characteristics-of-the-hypocrites-imam-ibn-al-qayyim",
       "time": "2027-01-01 17:21 UTC"
+    },
+    {
+      "handle": "a-treatise-on-hijab-shaykh-ibn-uthaymeen",
+      "time": "2027-01-01 21:30 UTC"
     }
   ],
   "announced_new": [
