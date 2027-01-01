@@ -1,0 +1,1 @@
+Instagram Stories need attention: one waiting blog story could not be scheduled because its image is missing from the stories folder; the extra book story was scheduled normally.
